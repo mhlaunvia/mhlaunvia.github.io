@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mhlaunvia.github.io/sitemap.xml
