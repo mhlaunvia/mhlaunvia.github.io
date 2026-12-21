@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google Analytics (GA4) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-9RKXV47MJ3"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-9RKXV47MJ3');
+</script>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Connect a Custom Domain to Systeme.io (Free Plan) — MH Launvia</title>
+<meta name="description" content="Connect a custom domain to Systeme.io on the free plan: add the domain, create two CNAME records, redirect the root, and check DNS — step by step.">
+<link rel="canonical" href="https://mhlaunvia.github.io/guides/connect-custom-domain-systemeio/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="MH Launvia">
+<meta property="og:title" content="Connect a Custom Domain to Systeme.io (Free Plan) — MH Launvia">
+<meta property="og:description" content="Connect a custom domain to Systeme.io on the free plan: add the domain, create two CNAME records, redirect the root, and check DNS — step by step.">
+<meta property="og:url" content="https://mhlaunvia.github.io/guides/connect-custom-domain-systemeio/">
+<meta property="og:image" content="https://mhlaunvia.github.io/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Connect a Custom Domain to Systeme.io (Free Plan) — MH Launvia">
+<meta name="twitter:description" content="Connect a custom domain to Systeme.io on the free plan: add the domain, create two CNAME records, redirect the root, and check DNS — step by step.">
+<link rel="icon" href="../../favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="512x512" href="../../favicon-512.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../../favicon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png">
+<link rel="stylesheet" href="../../assets/style.css">
+<script type="application/ld+json">[{"@context": "https://schema.org", "@type": "Article", "headline": "Connect a Custom Domain to Systeme.io (Free Plan)", "description": "Connect a custom domain to Systeme.io on the free plan: add the domain, create two CNAME records, redirect the root, and check DNS — step by step.", "author": {"@type": "Person", "name": "Malik Haroon"}, "publisher": {"@type": "Organization", "name": "MH Launvia"}, "datePublished": "2026-12-21", "dateModified": "2026-12-21", "mainEntityOfPage": "https://mhlaunvia.github.io/guides/connect-custom-domain-systemeio/"}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@context": "https://schema.org", "@type": "ListItem", "position": 1, "name": "Home", "item": "https://mhlaunvia.github.io/"}, {"@context": "https://schema.org", "@type": "ListItem", "position": 2, "name": "Websites, Domains & Hosting", "item": "https://mhlaunvia.github.io/websites-domains/"}, {"@context": "https://schema.org", "@type": "ListItem", "position": 3, "name": "Connect a Custom Domain to Systeme.io (Free Plan)", "item": "https://mhlaunvia.github.io/guides/connect-custom-domain-systemeio/"}]}]</script>
+</head>
+<body>
+<div class="trust">Free step-by-step guides for beginners worldwide &middot; <strong>No budget needed to start</strong></div>
+<header class="site"><div class="wrap nav">
+<a class="logo" href="../../"><img src="../../assets/logo-mark.png" width="38" height="38" alt="MH Launvia logo" style="border-radius:9px"><span>MH <em>Launvia</em></span></a>
+<button class="menu-btn" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+<nav class="main" aria-label="Main navigation">
+<a href="../../start-here/">Start Here</a><a href="../../guides/">Guides</a><a href="../../funnels/">Funnels</a><a href="../../email-marketing/">Email</a><a href="../../websites-domains/">Websites</a><a href="../../comparisons/">Comparisons</a><a class="btn small" href="../../my-stack/">My $0 Stack</a>
+</nav></div></header>
+<main>
+<div class="wrap crumbs"><a href="../../">Home</a> &rsaquo; <a href="../../websites-domains/">Websites, Domains &amp; Hosting</a> &rsaquo; Connect a Custom Domain to Systeme.io (Free Plan)</div>
+<section><div class="wrap"><article class="post">
+<span class="tag">Websites, Domains &amp; Hosting</span>
+<h1>Connect a Custom Domain to Systeme.io (Free Plan)</h1>
+<p class="meta">By <strong>Malik Haroon</strong> &middot; Last updated: 21 December 2026 &middot; Beginner friendly</p>
+<div class="disclosure"><strong>Affiliate disclosure:</strong> this guide contains affiliate links. If you sign up through them, MH Launvia may earn a commission at no extra cost to you. We only recommend tools we use ourselves. <a href="../../affiliate-disclosure/">Read our disclosure</a>.</div>
+<p>To connect a custom domain to Systeme.io, you add the domain inside Systeme.io, copy two CNAME records into your registrar&rsquo;s DNS settings, then redirect the bare domain to the <em>www</em> version. It looks technical the first time, but it is really three copy-and-paste steps, explained here in plain English for beginners in the USA, UK, Canada, Australia and beyond.</p>
+<div class="toc"><h2>Contents</h2><ol>
+<li><a href="#do-you-need-a-domain">Do you need a custom domain yet?</a></li>
+<li><a href="#before-you-start">Before you start: what you need</a></li>
+<li><a href="#step-1-add-domain">Step 1: Add the domain in Systeme.io</a></li>
+<li><a href="#step-2-cname-records">Step 2: Add the two CNAME records</a></li>
+<li><a href="#step-3-redirect-root">Step 3: Redirect the root domain to www</a></li>
+<li><a href="#step-4-check-and-homepage">Step 4: Check DNS and set your homepage</a></li>
+<li><a href="#common-problems">Common problems and fixes</a></li>
+<li><a href="#faq">Frequently asked questions</a></li>
+</ol></div>
+
+<h2 id="do-you-need-a-domain">Do you need a custom domain yet?</h2>
+<p>Honestly, not on day one. A Systeme.io subdomain is fine while you test an idea, build your first <a href="../create-landing-page-systemeio/">landing page in Systeme.io</a> and see whether anyone signs up. A custom domain becomes worth it when you start sharing links publicly, running a real brand name, or sending people from videos and social posts. Your own address looks more trustworthy and stays yours even if you change tools later.</p>
+<p>The good news is that connecting one costs nothing extra on the platform side. Checked on the <a href="https://systeme.io/pricing" rel="noopener" target="_blank">official Systeme.io pricing page</a> on 21 December 2026, the free plan includes <strong>1 custom domain</strong>, up to <strong>2,000 contacts</strong>, 1 email campaign, 1 automation rule and 1 workflow, with no credit card required. The domain itself is the only purchase: you buy it separately from a registrar and renew it yearly. Our <a href="../systemeio-free-plan-limits/">Systeme.io free plan limits guide</a> explains every ceiling before you commit.</p>
+
+<h2 id="before-you-start">Before you start: what you need</h2>
+<p>You need three things: a Systeme.io account, a domain you own, and access to that domain&rsquo;s DNS settings at your registrar, such as <a href="https://www.namecheap.com/" rel="noopener" target="_blank">Namecheap</a>, GoDaddy, Cloudflare or Hostinger. If you have not bought one yet, choose a short, spellable name and check the renewal price, not just the first-year discount.</p>
+<p>One warning before you touch anything: a domain can only point at one website. If your domain already runs a live site somewhere else, connecting it to Systeme.io will take that site offline at this address. If that is not what you want, connect a subdomain instead, such as <em>go.yourdomain.com</em>, and leave the main site alone. Also, do not delete existing email records (MX, SPF, DKIM) while you are in DNS &mdash; you are only adding two new records.</p>
+
+<h2 id="step-1-add-domain">Step 1: Add the domain in Systeme.io</h2>
+<p>If you do not have an account yet, <a href="https://systeme.io/?sa=sa0289154303c817d710e023664456c5a5e8d31331" rel="sponsored nofollow noopener" target="_blank">create a free Systeme.io account</a> first. Then, inside the dashboard, click your profile picture, open <strong>Settings</strong>, choose <strong>Custom Domain</strong> and click <strong>Add domain</strong>. In the popup, type your domain starting with <em>www</em> &mdash; for example <em>www.yourdomain.com</em> &mdash; and save. That <em>www</em> is required for a root-domain connection.</p>
+<p>After saving, a popup shows <strong>two CNAME records</strong>. Keep that window open, or copy both records into a note exactly as shown. The values are unique to your account, so never copy example values from a blog post or video, including this one. The first record points your <em>www</em> address at Systeme.io. The second, with the long underscore name, proves you control the domain so a security certificate can be issued for HTTPS.</p>
+
+<h2 id="step-2-cname-records">Step 2: Add the two CNAME records</h2>
+<p>Now log in at your registrar and open the DNS zone for your domain. It may be called DNS, Advanced DNS, DNS Records or DNS Zone Editor. Create two new records of type <strong>CNAME</strong> using the values from Systeme.io:</p>
+<table><tr><th>Record</th><th>Name (Host)</th><th>Target (Value)</th></tr>
+<tr><td>First CNAME</td><td><code>www</code></td><td>The <code>cloudfront.net</code> value shown in your account</td></tr>
+<tr><td>Second CNAME</td><td>The long <code>_</code> code shown in your account</td><td>The <code>acm-validations.aws</code> value shown in your account</td></tr></table>
+<p>Paste carefully. The most common beginner errors are adding your domain twice (typing <em>www.yourdomain.com</em> where the host field only wants <em>www</em>), trimming the long underscore code, or leaving an old <em>www</em> record in place that conflicts with the new one. If a <em>www</em> CNAME already exists, edit its target to the new value instead of adding a second one. Some registrars reject a trailing dot at the end of the target value; if saving fails, remove that final dot and try again.</p>
+<p>On Namecheap: Domain List, Manage, Advanced DNS, Add New Record. On Cloudflare, keep these records set to DNS only, per Systeme.io&rsquo;s registrar guidance. Leave TTL on automatic.</p>
+
+<h2 id="step-3-redirect-root">Step 3: Redirect the root domain to www</h2>
+<p>Visitors will type <em>yourdomain.com</em> without the <em>www</em>, so the bare root domain must forward to <em>www.yourdomain.com</em>. At most registrars, use the forwarding or redirection feature and create a redirect from the root domain to the <em>www</em> version. Hostinger is the exception in Systeme.io&rsquo;s official instructions: there, you create an ALIAS record on the root pointing at the same destination as your <em>www</em> CNAME.</p>
+<p>One honest limitation: many registrars only forward plain HTTP addresses, not HTTPS. If someone types the secure version of the bare domain and it does not load, that is usually why. Systeme.io&rsquo;s help centre suggests a provider with CNAME flattening, such as Cloudflare, or root-level CNAME support if HTTPS root redirection matters to you. Sharing the <em>www</em> link everywhere avoids the issue while you grow.</p>
+
+<h2 id="step-4-check-and-homepage">Step 4: Check DNS and set your homepage</h2>
+<p>DNS changes are not instant. Systeme.io says records can take <strong>24 to 48 hours</strong> to fully propagate, although they often appear much sooner, and domain approval can take a few hours. To check progress, use a DNS checker such as <a href="https://dnschecker.org" rel="noopener" target="_blank">dnschecker.org</a> and search the <em>full</em> record name, including your domain &mdash; for example <em>www.yourdomain.com</em> as a CNAME lookup. Green results across locations mean the record is live.</p>
+<p>When Systeme.io shows the domain as ready to use, one last step remains: define a homepage for the domain, so visitors landing on the root address see a real page instead of an empty one. Point it at your main funnel step or website homepage. Then test like a stranger: open both addresses on your phone, submit your own opt-in form, and confirm the thank-you page loads. If you still need the page itself, our guide to <a href="../build-sales-funnel-systemeio/">building a free sales funnel in Systeme.io</a> covers the opt-in and thank-you steps.</p>
+
+<h2 id="common-problems">Common problems and fixes</h2>
+<ul>
+<li><strong>Domain stuck on pending:</strong> usually a mistyped record. Compare both CNAMEs character by character with the popup values, then wait &mdash; propagation is slow, not broken.</li>
+<li><strong>Registrar refuses the record:</strong> a conflicting existing record is the usual cause. Find the old <em>www</em> entry, confirm it is safe to remove or edit, and retry.</li>
+<li><strong>www works, bare domain does not:</strong> the root redirect is missing or only handles HTTP. Recheck Step 3.</li>
+<li><strong>Domain loads an empty page:</strong> no homepage is assigned yet. Set one in Systeme.io as described in Step 4.</li>
+<li><strong>Old website disappeared:</strong> expected &mdash; a domain points at one website only. Use a subdomain if both must live.</li>
+</ul>
+<p>Still deciding where your website should live at all? Compare this route with a <a href="../free-website-github-pages/">free website on GitHub Pages</a>: many beginners run content on GitHub Pages and funnels on Systeme.io, linking the two together as part of a <a href="../start-online-business-zero-budget/">$0 budget stack</a>.</p>
+
+<h2 id="faq">Frequently asked questions</h2>
+<h3>Can I connect a custom domain on the Systeme.io free plan?</h3>
+<p>Yes. Checked 21 December 2026, the free plan includes 1 custom domain. You pay your registrar for the domain itself; Systeme.io charges nothing extra to connect it.</p>
+<h3>How long does the connection take?</h3>
+<p>Adding records takes about ten minutes; propagation can take 24 to 48 hours. Do not keep editing while you wait &mdash; every change can restart the clock.</p>
+<h3>Should I use www or the bare domain?</h3>
+<p>Systeme.io asks you to add the domain with <em>www</em>, then redirect the bare domain to it. Share the <em>www</em> version in your links and profiles so visitors always land on the working address.</p>
+<h3>Can I connect a subdomain instead?</h3>
+<p>Yes. A subdomain such as <em>go.yourdomain.com</em> follows the same idea &mdash; add it in Settings, then create the two CNAME records Systeme.io shows. This is the right choice if your main domain already runs a website you want to keep.</p>
+
+<div class="affbox"><h3>Start free, add your domain when ready</h3><p>Build your funnel and email list on Systeme.io&rsquo;s free plan, then connect one custom domain at no extra platform cost.</p><a class="btn" href="https://systeme.io/?sa=sa0289154303c817d710e023664456c5a5e8d31331" rel="sponsored nofollow noopener" target="_blank">Create your free Systeme.io account</a><p class="small">Affiliate link &mdash; we may earn a commission if you later upgrade, at no extra cost to you.</p></div>
+<p class="small">Written by Malik Haroon, founder of MH Launvia. Plan limits and connection steps checked against Systeme.io&rsquo;s official pricing page and help centre on 21 December 2026; always confirm current details on the official site.</p>
+<div class="affbox"><h3>Free $0 launch checklist</h3><p>The exact order to set up your free funnel, email list and website &mdash; no paid tools needed.</p><a class="btn" href="../../checklist/">Get the free checklist</a></div>
+<p><strong>Next guide:</strong> <a href="../systemeio-free-plan-limits/">Systeme.io Free Plan Limits: What You Get for $0</a> &middot; <a href="../../start-here/">Start Here roadmap</a></p>
+</article></div></section>
+</main>
+<footer class="site"><div class="wrap"><div class="cols">
+<div><a class="logo" href="../../"><img src="../../assets/logo-mark.png" width="38" height="38" alt="MH Launvia logo" style="border-radius:9px"><span>MH <em>Launvia</em></span></a>
+<p>Launch your online business from $0. Practical, beginner-friendly tech guides for readers in the USA, UK, Canada, Australia and beyond.</p></div>
+<div><h3>Categories</h3><a href="../../funnels/">Funnels &amp; Sales Pages</a><a href="../../email-marketing/">Email Marketing</a><a href="../../websites-domains/">Websites, Domains &amp; Hosting</a><a href="../../start-from-zero/">Start Online for $0</a><a href="../../comparisons/">Comparisons &amp; Reviews</a></div>
+<div><h3>Popular Guides</h3><a href="../../guides/systemeio-free-plan-limits/">Systeme.io Free Plan Limits</a><a href="../../guides/build-sales-funnel-systemeio/">Build a Free Sales Funnel</a><a href="../../guides/free-website-github-pages/">Free Website on GitHub Pages</a><a href="../../guides/start-online-business-zero-budget/">Start With a $0 Budget</a><a href="../../start-here/">Start Here</a></div>
+<div><h3>Company</h3><a href="../../about/">About</a><a href="../../how-we-test/">How We Test</a><a href="../../contact/">Contact</a><a href="../../privacy-policy/">Privacy Policy</a><a href="../../terms/">Terms of Use</a><a href="../../affiliate-disclosure/">Affiliate Disclosure</a><a href="../../disclaimer/">Disclaimer</a></div>
+</div><div class="copy"><span>&copy; 2026 MH Launvia. All rights reserved.</span><span><a href="https://www.facebook.com/MHLaunvia" target="_blank" rel="noopener">Facebook</a> &middot; <a href="https://www.youtube.com/@MHLaunvia" target="_blank" rel="noopener">YouTube</a></span><span>Made for beginners, everywhere.</span></div></div></footer>
+<script src="../../assets/main.js" defer></script>
+</body>
+</html>
