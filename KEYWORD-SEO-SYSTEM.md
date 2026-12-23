@@ -73,3 +73,24 @@ Selection rules:
 - Copy/rewrite, low-quality bulk, fake stats/volume, fake tests — kabhi nahi.
 - Bought links/traffic/reviews kabhi nahi.
 - Ek topic = ek article; purana article update karo, duplicate mat banao.
+
+## Daily Global SEO Research (laagu 2026-12-23, Haroon "Ye bhi")
+Roz **08:00 PKT** research report (schedule `mhlaunvia-daily-seo-research`),
+report file `~/workspace/mhlaunvia/seo-research/YYYY-MM-DD.md`.
+Audience: USA / UK / Canada / Australia beginners, $0/free angle. Random news nahi —
+sirf 6 categories ke andar trending/search demand.
+
+Har roz ki report mein lazmi:
+- **10 trending keyword ideas**
+- **3 best opportunities** (aaj/agle article ke liye)
+- **5 long-tail keywords**
+- **5 related questions** (People Also Ask style, FAQ ke liye)
+- **3 SEO titles** (≤60 chars)
+- **1 recommended article brief** (keyword, intent, outline, internal links)
+
+Har keyword ke saath: search intent, target audience, trend signal (jo asal dekha),
+competition signal (SERP mein kis qisam ki sites hain), priority (High/Medium/Low + wajah).
+**Volume/difficulty numbers sirf reliable data par** (Keyword Planner/Ahrefs asal access
+ho to) — warna "data nahi, signal-based" likho, guess kabhi nahi.
+Report ke best candidates `keyword-tracker.md` queue mein daalo; article publish ho to
+queue status published karo, duplicate entry nahi.
