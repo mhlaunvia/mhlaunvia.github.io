@@ -10,6 +10,7 @@ fake volume kabhi nahi.
 |---|---|---|---|---|---|---|---|
 | 2026-12-23 | AI Tools | free AI product description generator | write product descriptions with AI; AI product description examples; product description prompt; free AI tools for online store | Web search (4 candidate queries, SERP freshness + PAA-style angles, 2026-12-23) | Free AI Product Description Generator: Beginner Guide | https://mhlaunvia.github.io/guides/free-ai-product-description-generator/ | indexing requested 2026-12-23 (Search Console, priority crawl queue) |
 | 2026-12-24 | Digital Marketing (Email) | MailerLite free plan limits | is MailerLite still free; MailerLite free plan 250 subscribers; what happens if you exceed MailerLite free plan; is MailerLite free plan enough for beginners | Web search SERP checks (3 queries) + official MailerLite pricing page & free-plan update FAQ read 2026-12-24; Systeme.io free limits cross-checked via search | MailerLite Free Plan Limits (2026): What Changed | https://mhlaunvia.github.io/guides/mailerlite-free-plan-limits/ | indexing requested 2026-12-24 (Search Console, priority crawl queue; verdict: URL not on Google yet) |
+| 2026-12-25 | Free Tools | best free link in bio tools for beginners | free link in bio tool no selling fee; Linktree free plan limits; link in bio page without a website; sell digital products from link in bio | 2026-12-25 08:00 research SERP checks + official pricing pages read 2026-12-25: Beacons help pricing article, Lnk.Bio homepage pricing, Linktree + Taplink pricing pages (live browser read; Linktree text-fetch blocked) | Best Free Link in Bio Tools for Beginners (2026) | https://mhlaunvia.github.io/guides/best-free-link-in-bio-tools-for-beginners/ | pending — live verify ke baad Search Console request |
 
 ## Candidate log (research, not yet published)
 
@@ -43,3 +44,24 @@ items (Thu checklist, Fri MailerLite Short) se koi duplicate nahi.
 | 8 | queued | Affiliate Marketing | Affiliate Marketing Without Website or Followers | start affiliate marketing without website or followers | Broad keyword par Shopify authority + sakht competition, is liye narrow angle; disclosure/program rules focus. Short: disclosure rule. |
 | — | hold | Website & Blogging | Start a Blog for Free (platform comparison) | how to start a blog for free with no money | free-website-github-pages se overlap; sirf platform-limits comparison angle ho to uthao. |
 | — | hold | AI Tools | Free AI Marketing Tools for Small Business | free AI marketing tools for small business | Queue Priority 2 (15 Free AI Tools) se overlap — usi ke andar job-wise section banao, alag article nahi. |
+
+## Daily research queue — 2026-12-25 (report: seo-research/2026-12-25.md)
+Sources: web search SERP checks (10 queries, fresh Nov–25 Dec 2026 guides/tools);
+Trends/Search Console/Keyword Planner/Ahrefs/AnswerThePublic direct check nahi hua —
+volume data nahi mila, signal-based priority, koi number guess nahi. Duplicate check:
+9 live guides + Priority 1–8 queue + holds/candidates + social-log planned items
+(aaj 22:00 TEST MailerLite Short) se koi duplicate nahi. Platform ideas (3 Reels,
+2 checklists, 5 Shorts, 1 long) report mein har article se connected hain.
+
+| Priority | Status | Category | Article | Primary keyword angle | Validation / wajah |
+|---|---|---|---|---|---|
+| 9 | **published 2026-12-25** | Free Tools | Best Free Link in Bio Tools (Fees & Limits) | best free link in bio tools for beginners | Comparisons 2–23 din pehle updated ranking, chhoti sites; angle: unlimited links standard hai, asal farq selling fee/branding/analytics. Har fee/limit official pricing page se verify. Unit: Reel/Short "Your bio link takes a cut" + 5-check checklist; interim systemeio-free-plan-limits promote kare. |
+| 10 | queued | AI Tools | Free AI Voice Generator: Commercial Use Rules | free AI voice generator with commercial use | Ek guide 25 Dec updated; "most free plans monetized use allow nahi karte" common finding. Licence table official terms se, "not stated" jahan saaf na ho; YouTube AI-disclosure rule check. Unit: Reel/Short licence-check. |
+| 11 | queued | Digital Marketing | Welcome Email Sequence: 3 Emails for Beginners | welcome email sequence for beginners | Guide 3 din pehle updated ranking; live MailerLite/Systeme guides + P4/P7 ka cluster teesra article. Original example copy, template copy nahi. Unit: Reel/Short "Email 1 must deliver" + 3-email checklist. |
+| 12 | queued | Free Tools | Free QR Code Generator That Never Expires | free QR code generator no sign up never expires | Tool pages 15–28 din pehle updated; static vs dynamic expiry warning har result mein. Guide angle: printed-QR expiry checklist + scan test, sirf tool list nahi. Short: static vs dynamic. |
+| 13 | queued | Affiliate Marketing | Pinterest Affiliate Marketing for Beginners | Pinterest affiliate marketing for beginners | Guides 6–29 din pehle updated (19 Dec wale); P8 se alag traffic-channel angle. Pinterest + program rules official pages se verify, disclosure focus, income guarantee nahi. Short: disclosure rule. |
+| — | hold | Free Tools | Free invoice generator for freelancers | free invoice generator no sign up | Tool pages ranking, guide jagah tang, core se side topic — freelance article bane to supporting section. |
+| — | hold | Free Tools | Best free CRM small business | best free CRM free plan limits | Limits tezi se badalte hain, audience beginner-$0 se aage ki; queue lambi hai. |
+| — | hold | Online Business | First freelance client no experience | how to get first freelance client | Demand hai lekin P3/P5 se qareeb aur guides bohat similar; pehle woh publish hon. |
+| — | hold | Website & Blogging | Free SEO audit tools no sign up | free SEO audit tools no sign up | P6 keyword-research article ke andar section/supporting piece, alag article nahi. |
+| — | hold | Affiliate Marketing | Amazon affiliate without website | Amazon affiliate without a website | P8 se seedha overlap — alag article nahi, 3-sales/180-day + disclosure rules P8 ke section mein, official policies se verify. |
