@@ -11,6 +11,7 @@ fake volume kabhi nahi.
 | 2026-12-23 | AI Tools | free AI product description generator | write product descriptions with AI; AI product description examples; product description prompt; free AI tools for online store | Web search (4 candidate queries, SERP freshness + PAA-style angles, 2026-12-23) | Free AI Product Description Generator: Beginner Guide | https://mhlaunvia.github.io/guides/free-ai-product-description-generator/ | indexing requested 2026-12-23 (Search Console, priority crawl queue) |
 | 2026-12-24 | Digital Marketing (Email) | MailerLite free plan limits | is MailerLite still free; MailerLite free plan 250 subscribers; what happens if you exceed MailerLite free plan; is MailerLite free plan enough for beginners | Web search SERP checks (3 queries) + official MailerLite pricing page & free-plan update FAQ read 2026-12-24; Systeme.io free limits cross-checked via search | MailerLite Free Plan Limits (2026): What Changed | https://mhlaunvia.github.io/guides/mailerlite-free-plan-limits/ | indexing requested 2026-12-24 (Search Console, priority crawl queue; verdict: URL not on Google yet) |
 | 2026-12-25 | Free Tools | best free link in bio tools for beginners | free link in bio tool no selling fee; Linktree free plan limits; link in bio page without a website; sell digital products from link in bio | 2026-12-25 08:00 research SERP checks + official pricing pages read 2026-12-25: Beacons help pricing article, Lnk.Bio homepage pricing, Linktree + Taplink pricing pages (live browser read; Linktree text-fetch blocked) | Best Free Link in Bio Tools for Beginners (2026) | https://mhlaunvia.github.io/guides/best-free-link-in-bio-tools-for-beginners/ | indexing requested 2026-12-25 (Search Console malikharoong888, "Indexing requested" confirm; verdict: URL not on Google yet) |
+| 2026-12-26 | Online Business | Payhip vs Gumroad fees for beginners | Payhip free plan vs Gumroad direct sale fees; what to use instead of Lemon Squeezy for digital products; Gumroad Discover 30% fee; is Lemon Squeezy shutting down | 2026-12-26 08:00 research SERP checks + official pages read 2026-12-26: Payhip pricing page & help pricing article, Gumroad pricing page, Lemon Squeezy wind-down announcement & migration docs (search) | Payhip vs Gumroad Fees for Beginners: What You Keep | https://mhlaunvia.github.io/guides/payhip-vs-gumroad-fees-beginners/ | indexing pending |
 
 ## Candidate log (research, not yet published)
 
@@ -65,3 +66,24 @@ volume data nahi mila, signal-based priority, koi number guess nahi. Duplicate c
 | — | hold | Online Business | First freelance client no experience | how to get first freelance client | Demand hai lekin P3/P5 se qareeb aur guides bohat similar; pehle woh publish hon. |
 | — | hold | Website & Blogging | Free SEO audit tools no sign up | free SEO audit tools no sign up | P6 keyword-research article ke andar section/supporting piece, alag article nahi. |
 | — | hold | Affiliate Marketing | Amazon affiliate without website | Amazon affiliate without a website | P8 se seedha overlap — alag article nahi, 3-sales/180-day + disclosure rules P8 ke section mein, official policies se verify. |
+
+## Daily research queue — 2026-12-26 (report: seo-research/2026-12-26.md)
+Sources: web search SERP checks (10 queries, fresh Nov–26 Dec 2026 guides);
+Trends/Search Console/Keyword Planner/Ahrefs/AnswerThePublic direct check nahi hua —
+volume data nahi mila, signal-based priority, koi number guess nahi. Duplicate check:
+10 live guides + Priority 1–13 queue + holds/candidates + social-log planned items
+(aaj 19:00 link-in-bio checklist scheduled, Sun 27 Dec Short/Reel slot) se koi
+duplicate nahi. **Lemon Squeezy: naye sign-ups band (16 Nov 2026), payments
+31 Mar 2027 band — SERP guides official pages ke hawale se; article se pehle
+official page verify lazmi.**
+
+| Priority | Status | Category | Article | Primary keyword angle | Validation / wajah |
+|---|---|---|---|---|---|
+| 14 | **published 2026-12-26** | Online Business | Payhip vs Gumroad Fees (After Lemon Squeezy) | Payhip vs Gumroad fees for beginners | Comparisons 6–23 din pehle updated, chhoti sites; timely Lemon-closing hook + evergreen fee table $10/$14/$29. Har fee official pricing page se verify, processing alag. Unit: Reel/Short "Lemon Squeezy is closing" + 5 fee-checks checklist. |
+| 15 | queued | Online Business | Etsy Digital Product Fees: What You Keep | Etsy digital product fees explained | Guides 7–18 Dec updated, worked examples; angle: fixed fees chhoti price ko kha jati hain + Offsite Ads warning. Fees official Etsy policy se verify. Unit: Reel/Short "$3 download par kitna kata?" |
+| 16 | queued | Free Tools / Digital Marketing | Best Free Social Media Schedulers: Real Limits | best free social media scheduler free plan limits | Comparisons 12–29 din pehle updated; angle: queue cap vs monthly cap vs lifetime cap. Har limit official pricing page se verify, trial ko free mat likho. Unit: Reel/Short + limit-types checklist. |
+| 17 | queued | AI Tools | Free AI Video Generator, No Watermark: The Catch | free AI video generator no watermark | Guides 9–17 din pehle updated; angle: kuch "free" plans mein credits hi nahi / commercial use nahi. Limits + licence official terms se, "not stated" jahan saaf na ho. P10 voice ke saath cluster. Short: "no watermark — but zero credits?" |
+| 18 | queued | Online Business | How to Price Your First Digital Product | how to price your first digital product | Guides 2–23 din pehle updated; P14/P15 ke baad cluster ka teesra. Fee-math examples official fees se, income guarantee nahi. Unit: checklist "price set karne se pehle 4 checks". |
+| — | hold | Website & Blogging | Best free landing page builders | free landing page builder free plan limits | systemeio guides (landing page/funnel/free plan) se overlap; sirf "own domain + email collect" narrow angle ho to uthao. |
+| — | hold | Online Business | Digital product ideas 2027 | digital product ideas to sell in 2027 | P3/P5 se overlap, competition zyada; woh publish honay ke baad narrow (ek skill = ek product) angle. |
+| — | hold | Digital Marketing | First newsletter issue / Pinterest blog traffic | what to write in your first newsletter; Pinterest traffic new blog | Dono valid lekin email cluster (P4/P7/P11) aur P13 pehle; baad mein supporting articles. |
