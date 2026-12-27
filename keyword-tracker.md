@@ -12,6 +12,7 @@ fake volume kabhi nahi.
 | 2026-12-24 | Digital Marketing (Email) | MailerLite free plan limits | is MailerLite still free; MailerLite free plan 250 subscribers; what happens if you exceed MailerLite free plan; is MailerLite free plan enough for beginners | Web search SERP checks (3 queries) + official MailerLite pricing page & free-plan update FAQ read 2026-12-24; Systeme.io free limits cross-checked via search | MailerLite Free Plan Limits (2026): What Changed | https://mhlaunvia.github.io/guides/mailerlite-free-plan-limits/ | indexing requested 2026-12-24 (Search Console, priority crawl queue; verdict: URL not on Google yet) |
 | 2026-12-25 | Free Tools | best free link in bio tools for beginners | free link in bio tool no selling fee; Linktree free plan limits; link in bio page without a website; sell digital products from link in bio | 2026-12-25 08:00 research SERP checks + official pricing pages read 2026-12-25: Beacons help pricing article, Lnk.Bio homepage pricing, Linktree + Taplink pricing pages (live browser read; Linktree text-fetch blocked) | Best Free Link in Bio Tools for Beginners (2026) | https://mhlaunvia.github.io/guides/best-free-link-in-bio-tools-for-beginners/ | indexing requested 2026-12-25 (Search Console malikharoong888, "Indexing requested" confirm; verdict: URL not on Google yet) |
 | 2026-12-26 | Online Business | Payhip vs Gumroad fees for beginners | Payhip free plan vs Gumroad direct sale fees; what to use instead of Lemon Squeezy for digital products; Gumroad Discover 30% fee; is Lemon Squeezy shutting down | 2026-12-26 08:00 research SERP checks + official pages read 2026-12-26: Payhip pricing page & help pricing article, Gumroad pricing page, Lemon Squeezy wind-down announcement & migration docs (search) | Payhip vs Gumroad Fees for Beginners: What You Keep | https://mhlaunvia.github.io/guides/payhip-vs-gumroad-fees-beginners/ | indexing requested 2026-12-26 (Search Console malikharoong888, "Indexing requested" confirm; verdict: URL not on Google yet) |
+| 2026-12-27 | Free Tools | free remove.bg alternatives no watermark | free background remover bulk no sign up; remove.bg alternative for product photos white background; is remove.bg still free; can I remove backgrounds in bulk for free | 2026-12-27 08:00 research SERP checks + official pages read 2026-12-27: Pixlr remover page, Adobe Express remover page, Clipdrop homepage/pricing info, Pixelcut remove.bg-alternative page, Photoroom help centre (export limit, commercial use), Canva bulk remover page | Free remove.bg Alternatives: No Watermark, Bulk | https://mhlaunvia.github.io/guides/free-remove-bg-alternatives/ | indexing requested pending |
 
 ## Candidate log (research, not yet published)
 
@@ -87,3 +88,26 @@ official page verify lazmi.**
 | — | hold | Website & Blogging | Best free landing page builders | free landing page builder free plan limits | systemeio guides (landing page/funnel/free plan) se overlap; sirf "own domain + email collect" narrow angle ho to uthao. |
 | — | hold | Online Business | Digital product ideas 2027 | digital product ideas to sell in 2027 | P3/P5 se overlap, competition zyada; woh publish honay ke baad narrow (ek skill = ek product) angle. |
 | — | hold | Digital Marketing | First newsletter issue / Pinterest blog traffic | what to write in your first newsletter; Pinterest traffic new blog | Dono valid lekin email cluster (P4/P7/P11) aur P13 pehle; baad mein supporting articles. |
+
+## Daily research queue — 2026-12-27 (report: seo-research/2026-12-27.md)
+Sources: web search SERP checks (10 queries, fresh Nov–27 Dec 2026 guides);
+Trends/Search Console/Keyword Planner/Ahrefs/AnswerThePublic direct check nahi hua —
+volume data nahi mila, signal-based priority, koi number guess nahi. Duplicate check:
+11 live guides + Priority 1–18 queue + holds/candidates + social-log planned items
+(aaj 19:00 link-in-bio Short/Reel scheduled, Mon checklist, Tue Reel TEST) se koi
+duplicate nahi. **remove.bg standalone site 1 Dec 2026 band (SERP guides vendor pages
+ke hawale se) — article se pehle official pages verify lazmi, "unlimited free" daaway
+date ke saath likho.**
+
+| Priority | Status | Category | Article | Primary keyword angle | Validation / wajah |
+|---|---|---|---|---|---|
+| 19 | **published 2026-12-27** | Free Tools | Free remove.bg Alternatives (No Watermark, Bulk) | free remove.bg alternatives no watermark | Timely migration window; naye browser-based bulk tool pages Dec 2026 ranking. Angle: browser-based (upload nahi) vs Canva paid bulk vs desktop; har limit/licence official page se verify. Unit: Reel/Short "remove.bg is gone" + product-photo checklist. |
+| 20 | queued | Digital Marketing | Substack vs beehiiv Free Plans: 10% or Flat Fee | Substack vs beehiiv free plan for beginners | Comparisons 11–25 Dec checked, beehiiv Oct 2026 plan rename ke baad fresh; break-even math official prices se verify. Email cluster P4/P7/P11 ka platform article. Unit: Reel/Short 10% math + 6-check checklist. |
+| 21 | queued | Free Tools | Best Free Screen Recorders: No Watermark, Real Limits | best free screen recorder no watermark | Comparisons 20–23 Dec updated; angle: watermark ki jagah time limit (5/15/30 min), OBS/built-in unlimited. Har limit official page se verify. Unit: Reel/Short "check the clock". |
+| 22 | queued | AI Tools | Free AI Thumbnail Maker: Watermark & Commercial Use | free AI thumbnail maker YouTube no watermark | Guides 10–28 din pehle updated; YouTube Ask Studio naya free route, Canva Pro-element watermark catch. Licence official terms se. Unit: Short watermark trap. |
+| — | hold | AI Tools | Free AI chatbot for website | free AI chatbot for website free plan limits | Vendor-heavy SERP; sirf "credits ≠ replies" angle ho to uthao. |
+| — | hold | AI Tools | Free AI presentation maker | best free AI presentation maker free limits | One-time vs renewing credits angle acha, audience core se side; queue lambi hai. |
+| — | hold | AI Tools | Free AI transcription / subtitles | free AI transcription tool YouTube captions | SRT-export angle; P10/P17 video cluster ke baad supporting piece. |
+| — | hold | Digital Marketing | Start a newsletter for free 2027 | how to start a newsletter for free | P4/P20 se overlap — P20 ke baad hub article bane. |
+| — | hold | Free Tools | Free stock photos licence guide | best free stock photos commercial use | Sirf licence-catch checklist angle ho to; badi sites competition. |
+| — | hold | AI Tools | Free AI caption generator | best free AI caption generator social media | P16 scheduler article ke andar section, alag article nahi. |
