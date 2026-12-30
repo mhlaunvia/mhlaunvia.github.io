@@ -15,6 +15,7 @@ fake volume kabhi nahi.
 | 2026-12-27 | Free Tools | free remove.bg alternatives no watermark | free background remover bulk no sign up; remove.bg alternative for product photos white background; is remove.bg still free; can I remove backgrounds in bulk for free | 2026-12-27 08:00 research SERP checks + official pages read 2026-12-27: Pixlr remover page, Adobe Express remover page, Clipdrop homepage/pricing info, Pixelcut remove.bg-alternative page, Photoroom help centre (export limit, commercial use), Canva bulk remover page | Free remove.bg Alternatives: No Watermark, Bulk | https://mhlaunvia.github.io/guides/free-remove-bg-alternatives/ | indexing requested 2026-12-27 (Search Console malikharoong888, "Indexing requested" confirm, priority crawl queue; verdict: URL not on Google yet) |
 | 2026-12-28 | Digital Marketing | best free email marketing tools for beginners | free email marketing tool automation included; Mailchimp free plan 250 contacts alternative; which free email tool is best for a beginner 2027; welcome sequence free plan | 2026-12-28 08:00 research SERP checks + official pages read 2026-12-28: Systeme.io pricing, MailerLite pricing, Kit pricing, beehiiv pricing, Brevo help pricing plans, Mailchimp compare-plans | Best Free Email Marketing Tools for Beginners (2027) | https://mhlaunvia.github.io/guides/best-free-email-marketing-tools-beginners/ | indexing requested 2026-12-28 (Search Console malikharoong888, "Indexing requested" confirm, priority crawl queue; verdict: URL not on Google yet) |
 | 2026-12-29 | Website & Blogging | free AI domain name generator | free AI domain name generator with trademark check; domain name generator check renewal price; is a free domain name generator trademark safe; cheap domain first year renewal trap | 2026-12-29 08:00 research SERP checks + official pages read 2026-12-29: Atom generator page, Namelix terms (21 Nov 2026), Namecheap Beast Mode + domain pricing page, Porkbun .com page, Cloudflare Registrar page, USPTO federal trademark searching guidance | Free AI Domain Name Generator: Checks That Matter | https://mhlaunvia.github.io/guides/free-ai-domain-name-generator/ | indexing requested 2026-12-29 (Search Console malikharoong888, "Indexing requested" confirm, priority crawl queue; verdict: URL not on Google yet) |
+| 2026-12-30 | Website & Blogging / SEO | how to check AI search clicks in Google Search Console | Google Search Console AI clicks; AI Overview traffic; AI Mode clicks; AI search impressions; AI search performance report | ChatGPT report (Haroon forwarded 2026-12-30) + official Google docs read 2026-12-30: Search Central 1 Dec 2026 announcement, Generative AI performance report help page; asal Search Console account (malikharoong888, mhlaunvia property) live check 2026-12-30 — GenAI report/Insights card absent (insufficient AI impressions), Settings AI controls present | Check AI Search Clicks in Google Search Console (2027) | https://mhlaunvia.github.io/guides/check-ai-search-clicks-google-search-console/ | indexing requested 2026-12-30 (Search Console malikharoong888, "Indexing requested" confirm, priority crawl queue; verdict: URL not on Google yet) |
 
 ## Candidate log (research, not yet published)
 
@@ -157,3 +158,40 @@ Website & Blogging rotation fit.**
 | — | hold | AI Tools | Free AI business name generator (handles check) | free AI business name generator social handle check | Priority 29 se qareeb — usi ke andar section ya baad mein alag; duplicate risk. |
 | — | hold | AI Tools | Best free AI detectors: word limits | best free AI detector free plan limits | Guides 2–3 din pehle updated lekin student audience, core se side; humanizer angle kabhi nahi, sirf false-positive honesty. |
 | — | hold | Digital Marketing | Free media kit template for creators | free media kit template creators | Template pages fresh lekin core se side; supporting piece baad mein. Newsletter-start hold (P4/P20) barqarar. |
+
+## Daily research queue — 2026-12-30 (report: seo-research/2026-12-30.md)
+Sources: web search SERP checks (10 queries, fresh Dec 2026 guides/tool pages);
+Trends/Search Console/Keyword Planner/Ahrefs/AnswerThePublic direct check nahi
+hua — volume data nahi mila, signal-based priority, koi number guess nahi.
+Duplicate check: 14 live guides + Priority 1–33 queue + holds/candidates +
+social-log planned items (Wed 19:00 checklist + 22:00 long, Thu checklist/Reel)
+se koi duplicate nahi. **RECOMMENDED (khud choose kiya): Priority 34 popup
+builders — Wednesday Digital Marketing rotation fit. SERP free-cap numbers
+takraate hain (OptiMonk 5,000 vs 10,000 pageviews; Senja 10 vs 15) — article
+se pehle har limit official pricing page se verify lazmi.**
+
+| Priority | Status | Category | Article | Primary keyword angle | Validation / wajah |
+|---|---|---|---|---|---|
+| 34 | queued | Digital Marketing | Best Free Popup Builders: Pageviews, Visitors or Lifetime Views? | best free popup builder free plan limits | Comparisons 1–29 din pehle updated, chhoti sites; angle: free caps teen qisam ke (pageviews/month, visitors/month, lifetime views one-time). Har limit official page se verify. Unit: Reel/Short "your free popup runs out" + 5-check checklist. |
+| 35 | queued | Free Tools | Best Free Form Builders: The Response Cap Is the Real Limit | best free form builder Typeform alternative response limits | 2027 guides 8–15 Dec updated; angle response cap (Typeform chhota, Tally/Fillout/Google Forms bare). Vendor daaway date ke saath, caps official pages se verify. Unit: Reel/Short form-closed hook. |
+| 36 | queued | Online Business | Best Free Appointment Booking Tools: Calendly Alternatives | best free appointment booking tools Calendly alternative | Guides 1–15 din pehle updated; angle: caps chaar qisam ke (event types/calendars/bookings/seats). Har limit official page se verify, trial free nahi. Unit: Short "Calendly free = 1 meeting type". |
+| 37 | queued | Digital Marketing | Free Content Calendar Template 2027: Plan in 30 Minutes | free content calendar template 2027 social media | Template pages 4–7 din pehle updated, January planning window timely; P16 scheduler se alag planning-sheet angle, apni original structure. Unit: Reel/Short + 6-column checklist. |
+| 38 | queued | Digital Marketing | Best Free Testimonial Widgets: Count the Cap First | best free testimonial widget free plan testimonial cap | Guides 5–20 din pehle updated; angle: testimonial-count cap vs monthly-view cap. Caps official pages se verify, fake testimonial kabhi nahi. Unit: Short cap-count. |
+| — | hold | Digital Marketing | Free email subject line generator / UTM builder | free email subject line generator no sign up; free UTM builder no sign up | Dono tool pages fresh lekin patle topic — P11 welcome sequence / P32 blog traffic ke andar section, alag article nahi. |
+| — | hold | Digital Marketing | Free heatmap tools (Clarity vs Hotjar) | best free heatmap tools Microsoft Clarity | Hotjar free naye sign-ups band angle acha, lekin beginner ke paas traffic pehle chahiye — supporting piece baad mein. |
+| — | hold | AI Tools / Online Business | Free AI ad copy generator; free webinar tools | free AI ad copy generator no sign up; best free webinar tools free plan limits | Paid ads $0 core se side; webinar audience abhi list-building ke pehle step par — P4/P20 ke baad. |
+
+## ChatGPT research queue — 2026-12-30 (Haroon forwarded, report: seo-research/2026-12-30.md)
+ChatGPT Daily Global SEO Keyword Research Report, Haroon ne main chat mein
+forward ki. Volume/difficulty data nahi — competition editorial estimates,
+koi guarantee nahi. **Top pick aaj 2026-12-30 11:00 article hai** (job body
+mein governing note); aaj ki apni research ka RECOMMENDED Priority 34 popup
+builders queue mein waisa hi rahega, agle dinon mein aayega.
+
+| Priority | Status | Category | Article | Primary keyword angle | Validation / wajah |
+|---|---|---|---|---|---|
+| 39 | **published 2026-12-30** | Website & Blogging / SEO | How to Check AI Search Clicks in Google Search Console (2027) | how to check AI search clicks in Google Search Console | Google 1 Dec AI-search reporting announcement + 29 Dec coverage; specific beginner problem. Slug check-ai-search-clicks-google-search-console. Asal account/official docs check baghair steps ka daawa nahi; har site ko wohi options nahi milte; screenshots asal; sirf mojooda pages internal link. |
+| 40 | queued | AI Tools | Best Free AI Video Tools for Small Business Marketing | free AI video tools for small business marketing | 28 Dec fresh coverage; free limits/watermark/export/commercial terms khud test karke, trial free nahi. |
+| — | merge P1 | Website & Blogging | Free AI Website Builders: What Can Beginners Actually Publish? | free AI website builder with free publishing | Priority 1 Best AI Website Builders se overlap — alag article nahi, free-publishing angle P1 mein merge. |
+| — | queue maujood | Affiliate Marketing | How to Start Affiliate Marketing with No Money in 2027 | how to start affiliate marketing with no money in 2027 | P8/P33 affiliate queue se milao, duplicate nahi; disclosure lazmi, income guarantee nahi. |
+| 41 | queued | Website & Blogging / SEO | Why Is My Website Not Appearing in Google AI Search? | why is my website not appearing in Google AI search | ChatGPT #2 very-high; P39 ke baad natural follow-up, specific troubleshooting query. |
