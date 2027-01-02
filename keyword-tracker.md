@@ -19,6 +19,8 @@ fake volume kabhi nahi.
 | 2026-12-31 | Digital Marketing (Email) | build an email list with Systeme.io free | how to build an email list for free; Systeme.io opt-in page; Systeme.io squeeze page; first 100 email subscribers | 1-month plan topic (31 Dec) + web search SERP checks (4 queries, fresh Dec 2026 guides) + official Systeme.io help centre read 2026-12-31: domain authentication, personal-email sender ban, double opt-in, automation rule trigger; free limits cross-checked vs published pricing info | Build an Email List With Systeme.io (Free) | https://mhlaunvia.github.io/guides/build-email-list-systemeio/ | indexing requested 2026-12-31 (Search Console malikharoong888, "Indexing requested" confirm, priority crawl queue; verdict: URL not on Google yet) |
 | 2027-01-01 | Online Business | best free online course platforms sell a course no monthly fee | free course platforms no monthly fee; sell an online course with no monthly fee; Teachable free plan gone; Thinkific free plan removed | 2027-01-01 08:00 research SERP checks + official pages read 2027-01-01: Systeme.io online courses page (1 course/500 students/0% fee), Payhip official pages (5% free plan, unlimited products), Gumroad pricing + fees help (10%+$0.50+processing, Discover 30%), Kit pricing/help via search (3.5%+$0.30 incl. processing, free to 10,000 subs); Teachable/Thinkific/Podia free-plan removal verified via fresh Dec 2026 pricing checks of official pages | Best Free Course Platforms: No Monthly Fee (2027) | https://mhlaunvia.github.io/guides/best-free-course-platforms-no-monthly-fee/ | indexing requested 2027-01-01 (Search Console malikharoong888, "Indexing requested" confirm, priority crawl queue; verdict: URL not on Google yet) |
 
+| 2027-01-02 | Online Business | free business email with your own domain | Zoho free plan limits; Gmail Send as January 2027; Cloudflare Email Routing receive only; free business email no IMAP | 2027-01-02 08:00 research SERP checks + official pages read 2027-01-02: Zoho Workplace/Mail pricing (Free 5 users/5GB/no IMAP-POP/select data centres, Mail Lite US$1 yearly), Google Gmail Help updated 16 Dec 2026 (Send as stays, Gmailify/POP web ends Jan 2027 — research brief ka Send-as-ending angle correct kiya), Cloudflare Email Routing docs (forward-only) | Free Business Email on Your Domain: Real Limits | https://mhlaunvia.github.io/guides/free-business-email-own-domain/ | indexing pending |
+
 ## Candidate log (research, not yet published)
 
 | Date | Category | Candidate keyword | Signal | Decision |
@@ -245,3 +247,27 @@ har fee/limit official pricing page verify lazmi, trial ko free mat likho.**
 | — | hold | Free Tools | Free email verifier renewing credits | free email verifier credits renew monthly | One-time sample vs renewing credits angle acha; sirf opt-in list hygiene, cold-email kabhi nahi; email cluster ke baad. |
 | — | hold | AI Tools | Best free AI meeting recorder limits | best free AI meeting recorder free plan limits | Guides 1–3 din pehle, freshest SERP; note-taker/transcription holds ke saath ek article, consent section lazmi. |
 | — | hold | Free Tools | Best free invoicing software freelancers | best free invoicing software for freelancers free plan limits | Guides 1–3 din pehle lekin purana invoice-generator hold barqarar; freelance supporting section baad mein. |
+
+## Daily research queue — 2027-01-02 (report: seo-research/2027-01-02.md)
+Sources: web search SERP checks (10 queries, fresh Dec 2026–2 Jan 2027 guides);
+Trends/Search Console/Keyword Planner/Ahrefs/AnswerThePublic direct check nahi
+hua — volume data nahi mila, signal-based priority, koi number guess nahi.
+Duplicate check: 17 live guides + Priority 1–51 queue + holds/candidates +
+social-log planned items (Sat checklist 19:00 scheduled, Sun Reel/Short 19:00)
+se koi duplicate nahi. **RECOMMENDED (khud choose kiya): Priority 52 free
+business email — Saturday Online Business rotation fit, Gmail "Send as"
+January 2027 change timely (SERP guides ke mutabiq; article se pehle official
+Google/Zoho pages verify lazmi).**
+
+| Priority | Status | Category | Article | Primary keyword angle | Validation / wajah |
+|---|---|---|---|---|---|
+| 52 | **published 2027-01-02** | Online Business / Website & Blogging | Free Business Email on Your Domain: Real Limits | free business email with your own domain Zoho free plan limits | Guides 3–25 din pehle updated, chhoti sites; angle Gmail Send-as Jan 2027 khatam, forwarding receive-only, asal free mailbox Zoho (5 users/5GB/no IMAP/region). Har limit official page se verify. Unit: Reel "Gmail ending this trick" + Shorts + 5-check checklist. |
+| 53 | queued | Online Business | Sell Notion Templates: Fees on $19 and $49 | how to sell Notion templates fees Marketplace vs Gumroad vs Etsy | Guides 2–9 din pehle updated; fee math Notion 8%+$0.40 waitlist vs Gumroad 10%+$0.50+processing vs Etsy stack. Fees official verify, income guarantee nahi. Unit: Reel/Short $19 math. |
+| 54 | queued | Online Business | Accept Payments Without a Website: Link Fees | accept payments online without a website payment links fees | Guides 3–33 din pehle updated, 2027 titles; payment link vs invoice vs ACH fee table $50/$300. Fees + country availability official pages se verify. Unit: Reel/Short + 4 fee-check checklist. |
+| 55 | queued | Free Tools | Best Free Project Management Tools: What Stops You First | best free project management tools free plan limits | Guides 1 Jan 2027 updated; angle seat vs storage vs board vs issue cap. Har limit official pricing page se verify. Unit: Short cap-types. |
+| 56 | queued | Free Tools / Digital Marketing | Best Free URL Shorteners: Lifetime vs Monthly Caps | best free URL shortener custom domain free plan limits | Comparisons 1–6 din pehle updated; Short.io 1,000 total vs Dub 25/month vs Bitly 5/month+ads, numbers takraate hain — official resolve karo. P12 QR support. Short: Bitly 5 links. |
+| — | merge P42 | Affiliate Marketing | Amazon Associates disclosure YouTube exact wording | Amazon affiliate disclosure YouTube | Guides 1–39 din pehle updated lekin P42 se overlap — alag article nahi, Amazon/YouTube section P42 mein merge. |
+| — | hold | Free Tools | Best free cloud storage catches | best free cloud storage free plan limits | Guides 2–4 din pehle lekin competition zyada; sirf file-cap/inactivity catches angle ho to uthao. |
+| — | hold | Free Tools | Best free help desk software limits | best free help desk software free plan limits | Guides 1 Jan updated; P48 live chat ke baad supporting, pehle overlap. |
+| — | hold | Online Business | Start faceless YouTube channel free tools | how to start faceless YouTube channel free tools | Guides fresh lekin hype competition; sirf rules/licence honest angle, YPP bar official verify baghair nahi. |
+| — | hold | Website & Blogging | Check website speed free Core Web Vitals | how to check website speed free tools | P39/P41/P46 cluster supporting piece baad mein. |
